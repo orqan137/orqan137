@@ -5,7 +5,6 @@
 
 <p align="center">
   <a href="https://github.com/orqan137"><img alt="GitHub orqan137" src="https://img.shields.io/badge/GitHub-orqan137-181717?style=flat-square&logo=github&logoColor=white"></a>
-  <a href="https://solved.ac/profile/castleh0326"><img alt="solved.ac castleh0326" src="https://img.shields.io/badge/solved.ac-castleh0326-17CE3A?style=flat-square"></a>
 </p>
 
 <a name="contents"></a>
@@ -623,10 +622,6 @@
 <a name="activity"></a>
 
 ## 🌊 04. Activity
-
-<a href="https://solved.ac/profile/castleh0326">
-  <img alt="castleh0326의 solved.ac 등급, 풀이 기록" src="./assets/solved-ac-card-20261015.png" width="400">
-</a>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=orqan137&amp;show_icons=true&amp;hide_border=true&amp;hide_rank=true&amp;disable_animations=true&amp;theme=github_dark&amp;title_color=58a6ff&amp;icon_color=58a6ff">
